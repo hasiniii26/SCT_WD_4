@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📝 To-Do List</h1>
+
+    <div class="tabs">
+
+        <button id="addTab" class="active-tab">
+            ➕ Add Task
+        </button>
+
+        <button id="viewTab">
+            📋 My Tasks
+        </button>
+
+    </div>
+
+    <!-- ADD TASK SECTION -->
+
+    <div id="addSection">
+
+        <div class="form-card">
+
+            <div class="field">
+
+                <label>📝 Task</label>
+
+                <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter task..."
+                >
+
+            </div>
+
+            <div class="field">
+
+                <label>📅 Due Date</label>
+
+                <input
+                        type="date"
+                        id="taskDate"
+                >
+
+            </div>
+
+            <div class="field">
+
+                <label>⏰ Due Time</label>
+
+                <input
+                        type="time"
+                        id="taskTime"
+                >
+
+            </div>
+
+            <div class="field">
+
+                <label>🔥 Priority</label>
+
+                <select id="priority">
+
+                    <option value="High">
+                        High
+                    </option>
+
+                    <option value="Medium" selected>
+                        Medium
+                    </option>
+
+                    <option value="Low">
+                        Low
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button id="addTask">
+                ➕ Add Task
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- TASK SECTION -->
+
+    <div id="viewSection" style="display:none;">
+
+        <div class="stats">
+
+            ✨
+            <span id="taskCount">0</span>
+            Tasks Remaining
+
+        </div>
+
+        <h3>📌 Pending Tasks</h3>
+
+        <ul id="pendingList"></ul>
+
+        <h3>✅ Completed Tasks</h3>
+
+        <ul id="completedList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
